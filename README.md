@@ -2,11 +2,19 @@
 
 Portafolio personal de proyectos tecnológicos con diseño futurista: fondo de estrellas animado, efectos *glitch*, terminal interactiva y tarjetas de proyectos con estado "en desarrollo".
 
-Es un único archivo `index.html` (HTML, CSS y JavaScript sin dependencias). Para verlo, basta con abrirlo en el navegador.
+Está hecho con HTML, CSS y JavaScript sin dependencias, separado en tres archivos:
+
+| Archivo | Contenido |
+|---|---|
+| `index.html` | Estructura y contenido de la página |
+| `styles.css` | Estilos, colores y animaciones |
+| `script.js` | Proyectos, interacciones y efectos animados |
+
+Para verlo, abre `index.html` en el navegador (los tres archivos deben estar en la misma carpeta).
 
 ## Agregar un proyecto
 
-En `index.html`, busca el arreglo `const PROJECTS` y añade o edita un objeto:
+En `script.js`, busca el arreglo `const PROJECTS` y añade o edita un objeto:
 
 ```js
 {
@@ -26,6 +34,8 @@ En `index.html`, busca el arreglo `const PROJECTS` y añade o edita un objeto:
 Mientras un proyecto tenga `status: "wip"`, su tarjeta muestra la animación de "en desarrollo" y la barra de progreso.
 
 ## Personalizar
+
+En `index.html`:
 
 - Nombre: busca `TU/NOMBRE` y `Tu Nombre`.
 - Correo: busca `tucorreo@ejemplo.com`.
